@@ -83,7 +83,7 @@ Error: An unexpected error has occurred.
 
 ### Testing the PR
 
-PR - https://github.com/firebase/firebase-tools/issues/11676
+PR - https://github.com/firebase/firebase-tools/pull/11686
 
 1. Run `firebase --version`
 
