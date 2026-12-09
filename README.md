@@ -6,7 +6,7 @@
 
 1. Run `firebase emulators:start --project demo-project`
 2. On a new terminal, run `node repro.mjs`
-   - No indication of errors
+   - No indication that the emulator shut down, though 500 is the response code
 
 ```$ node repro.mjs
 500
